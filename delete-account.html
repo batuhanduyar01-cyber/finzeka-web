@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FinZeka - Hesap Silme</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: #f0f4ff; color: #333; }
+        .header { background: linear-gradient(135deg, #1B4FD8, #6C3BD5); padding: 40px 20px; text-align: center; color: white; }
+        .header h1 { font-size: 2em; margin-bottom: 8px; }
+        .header a { color: rgba(255,255,255,0.8); text-decoration: none; font-size: 0.9em; }
+        .container { max-width: 700px; margin: 40px auto; padding: 0 20px; }
+        .card { background: white; border-radius: 16px; padding: 30px; margin-bottom: 20px; box-shadow: 0 2px 10px rgba(0,0,0,0.08); }
+        h2 { color: #1B4FD8; margin-bottom: 20px; font-size: 1.5em; }
+        h3 { color: #333; margin: 20px 0 10px; }
+        p, li { line-height: 1.8; color: #555; margin-bottom: 10px; }
+        ol { padding-left: 20px; }
+        .warning { background: #FFF3CD; border: 1px solid #FFECB5; border-radius: 8px; padding: 15px; margin: 20px 0; }
+        .warning p { color: #856404; margin: 0; }
+        .btn { display: inline-block; background: #DC3545; color: white; padding: 14px 28px; border-radius: 8px; text-decoration: none; font-weight: 600; margin-top: 20px; }
+        .btn:hover { background: #c82333; }
+        .footer { text-align: center; padding: 40px 20px; color: #888; font-size: 0.9em; }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>FinZeka</h1>
+        <a href="index.html">&larr; Ana Sayfaya Dön</a>
+    </div>
+    <div class="container">
+        <div class="card">
+            <h2>Hesap Silme Talebi</h2>
+            <p>FinZeka hesabınızı ve tüm ilişkili verilerinizi kalıcı olarak silmek istiyorsanız, aşağıdaki adımları izleyin.</p>
+
+            <h3>Hesap Silme Adımları</h3>
+            <ol>
+                <li>Aşağıdaki butona tıklayarak bize e-posta gönderin.</li>
+                <li>E-postanızda hesabınıza kayıtlı e-posta adresinizi belirtin.</li>
+                <li>Talebiniz 48 saat içinde işleme alınacaktır.</li>
+                <li>Hesabınız silindiğinde onay e-postası alacaksınız.</li>
+            </ol>
+
+            <div class="warning">
+                <p><strong>Uyarı:</strong> Hesabınız silindiğinde aşağıdaki veriler kalıcı olarak kaldırılır ve geri getirilemez:</p>
+            </div>
+
+            <h3>Silinen Veriler</h3>
+            <ol>
+                <li>Profil bilgileriniz (ad, e-posta)</li>
+                <li>Tüm işlem kayıtlarınız (gelir, gider)</li>
+                <li>Bütçe hedefleriniz</li>
+                <li>Taksit bilgileriniz</li>
+                <li>Finansal sağlık skoru geçmişiniz</li>
+                <li>AI kategorizasyon verileri</li>
+                <li>Uygulama ayarlarınız ve tercihleriniz</li>
+            </ol>
+
+            <h3>Saklama Süresi</h3>
+            <p>Hesap silme talebinizin ardından verileriniz 30 gün içinde tüm sistemlerimizden kalıcı olarak silinir. Bu süre zarfında hesabınızı yeniden aktive etme imkanınız bulunur.</p>
+
+            <a class="btn" href="mailto:finzekaapp@gmail.com?subject=Hesap%20Silme%20Talebi&body=Merhaba%2C%0A%0AFinZeka%20hesab%C4%B1m%C4%B1n%20ve%20t%C3%BCm%20verilerimin%20silinmesini%20talep%20ediyorum.%0A%0AKay%C4%B1tl%C4%B1%20e-posta%20adresim%3A%20%0A%0ASayg%C4%B1lar%C4%B1mla">Hesap Silme Talebi Gönder</a>
+        </div>
+    </div>
+    <div class="footer">
+        <p>&copy; 2026 FinZeka. Tüm hakları saklıdır.</p>
+        <p>İletişim: finzekaapp@gmail.com</p>
+    </div>
+</body>
+</html>
